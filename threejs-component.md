@@ -12,7 +12,7 @@ The ThreeJSView component differs from a traditional Meteor react component beca
 ThreeJS is itself a very complex view system with its own input mechanisms and high performance javascript based animation paradigm using the RAF.
 ## Semantic Separation
 * Being a novice at both Meteor and React, I attempt to follow a basic cookbook approach to control of the view from external stimuli.  
-* External stimuli are input to the component via typed events that the ThreeJSViewActionStore accepts.  
+* External stimuli are input to the component using MeteorFlux and are characterized as typed events that the ThreeJSViewActionStore accepts.  
 * Any semantic interpolations of those events are done in the store to generate an ActionState and a generic backend event is emitted to the ThreeJSViewContainer which is a listener for that event.
 * The listener will do call ThreeJSViewActionStore.getAll() to retrieve the state update and then do a setState().  
 * From there the event bubbles via react mechanisms and the shouldComponentUpdate() method receives the state and calls a plugin.handleAction() with the new action in the state and modifies the view accordingly using threejs specific methods.  
