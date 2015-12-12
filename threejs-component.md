@@ -18,10 +18,10 @@ ThreeJS is itself a very complex view system with its own input mechanisms and h
 * From there the event bubbles via react mechanisms and the shouldComponentUpdate() method receives the state and calls a plugin.handleAction() with the new action in the state and modifies the view accordingly using threejs specific methods.  
 
 ## Application Specific Actions versus Generic ThreeJS Actions
-A plugin approach is used to allow the component to be tailored to specific application uses without having to modify the core ThreeJSView component.  
-In ThreeJSView.componentDidMount(), a call to plugin.setContext() is made, passing the scene, camera and renderer which are threejs specific items.
-In this example component the plugin is defined in ThreeJSViewPlugin.js and specified in the state.plugin attribute which can be set via ThreeJSViewActionStore.setPlugin().  
-The only caveat is that the store defines the actions and the plugin must match the actions event api.  The ThreeJSView component knows nothing and just proxies the Action events through.  
+* A plugin approach is used to allow the component to be tailored to specific application uses without having to modify the core ThreeJSView component.  
+* In ThreeJSView.componentDidMount(), a call to plugin.setContext() is made, passing the scene, camera and renderer which are threejs specific items.
+* In this example component the plugin is defined in ThreeJSViewPlugin.js and specified in the state.plugin attribute which can be set via ThreeJSViewActionStore.setPlugin().  
+* The only caveat is that the store defines the actions and the plugin must match the actions event api.  The ThreeJSView component knows nothing and just proxies the Action events through.  
 # Architecture
 # Implementation
 # Use cases
