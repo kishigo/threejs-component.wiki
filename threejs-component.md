@@ -21,7 +21,7 @@ ThreeJS is itself a very complex view system with its own input mechanisms and h
 * A plugin approach is used to allow the component to be tailored to specific application uses without having to modify the core ThreeJSView component.  
 * In ThreeJSView.componentDidMount(), a call to plugin.setContext() is made, passing the scene, camera and renderer which are threejs specific items.
 * In this example component the plugin is defined in ThreeJSViewPlugin.js and specified in the state.plugin attribute which can be set via ThreeJSViewActionStore.setPlugin().  
-* The only caveat is that the store defines the actions and the plugin must match the actions event api.  The ThreeJSView component knows nothing and just proxies the Action events through.  
+* The only caveat is that the store defines the actions and the plugin must match the actions event api.  The ThreeJSView component knows nothing and just proxies the Action events from store to plugin.  Stores and plugins are expected to be strongly coupled at the event api level.  
 
 # Architecture
 # Implementation
