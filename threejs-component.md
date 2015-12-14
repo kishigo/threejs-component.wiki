@@ -1,5 +1,5 @@
 # Summary
-ThreeJSView is an exploration into creating a simple, generic Meteor threejs component that is usable both in Blaze and React template modes.  The component is built using react and the associated react-template-helper.
+ThreeJSView is an exploration into creating a simple, generic Meteor threejs component that is usable both in Meteor's Blaze and Meteor's React template modes.  The component is built using react and the associated react-template-helper.
 # Dependencies
 See the .meteor/packages file
 # Usage
@@ -7,7 +7,7 @@ hello.html shows how to embed the component into a blaze template: "hello".
 <div>{{> React component=ThreeJSViewContainer userId=_id}}</div>
 We use the react methodology of wrapping the actual component, ThreeJSView with a container, ThreeJSViewContainer which allows the ThreeJSView part to be application independent while any application specific initialization is done in ThreeJSContainer.
 # Theory
-The ThreeJSView component differs from a traditional Meteor react component because while it uses the react paradigm to allow it to be defined and inserted without an associated .html template, it avoids using the virtual dom aspect of react.
+The ThreeJSView component differs from a traditional Meteor react component because while it uses the react paradigm to allow it to be defined and inserted without an associated .html template, it does not utilize the virtual dom aspect of react for updating the view.
 ## Rationale
 ThreeJS is itself a very complex view system with its own input mechanisms and high performance javascript based animation paradigm using the RAF.
 ## Semantic Separation
